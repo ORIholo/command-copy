@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>検索＆コピー</title>
+</head>
+<body>
+
+<button id="copy" onclick="navigator.clipboard.writeText(`for /f &quot;delims=&quot; %i in ('dir /s /b 123456789.txt') do type &quot;%i&quot; | clip`)">
+検索＆コピー
+</button>
+
+<script>
+window.onload = function () {
+    document.getElementById("copy").focus();
+};
+</script>
+
+</body>
+</html>
