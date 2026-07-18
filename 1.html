@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>UTF-8</title>
+</head>
+<body>
+
+<button id="copy" onclick="navigator.clipboard.writeText('chcp 65001')">
+UTF-8
+</button>
+
+<script>
+window.onload = function () {
+    document.getElementById("copy").focus();
+};
+</script>
+
+</body>
+</html>
